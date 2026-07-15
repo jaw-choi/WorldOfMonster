@@ -1,0 +1,4 @@
+Name,MaxHP,MaxStamina,Defense,Attack,AttackSpeed
+GreatSword,500,300,50,150,0.8
+Bow,500,300,20,100,1.5
+SwordShield,500,300,80,80,1.2

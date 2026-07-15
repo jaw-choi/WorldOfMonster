@@ -1,0 +1,16 @@
+#pragma once
+
+#define BBKEY_HOMEPOS TEXT("HomePos")
+#define BBKEY_PATROLPOS TEXT("PatrolPos")
+#define BBKEY_TARGET TEXT("Target")
+#define BBKEY_TARGETPOS TEXT("TargetPos")
+#define BBKEY_ACTIONSTATE TEXT("ActionState")
+#define BBKEY_ORBITPOS TEXT("OrbitPos")
+#define BBKEY_IS_IN_ATTACK_RANGE TEXT("IsInAttackRange")
+#define BBKEY_DISTANCE           TEXT("Distance")
+#define BBKEY_IS_ATTACKING       TEXT("IsAttacking")
+#define BBKEY_IS_PARRYABLE       TEXT("IsParryable")
+#define BBKEY_IS_STUNNED         TEXT("IsStunned")
+#define BBKEY_IS_PARRIED         TEXT("IsParried")
+#define BBKEY_IS_DEAD            TEXT("IsDead")
+#define BBKEY_IS_SPAWNING        TEXT("IsSpawning")
